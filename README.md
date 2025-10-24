@@ -19,7 +19,7 @@ no. 1254524 N).
 # Citation:
 If you are using this dataset please cite:
 
-`Lepneva, Mariia. "Social Network Data on Chinese Buddhism in the Ming and Qing: An Expanded Dataset Based on Qing Genealogies of the Vinaya Tradition." 2025. https://github.com/Mariia-Lepneva/Vinaya_monastics_in_Qing_genealogies`
+`Lepneva, Mariia. "Social Network Data on Chinese Buddhism in the Ming and Qing: An Expanded Dataset Based on Qing Genealogies of the Vinaya Tradition." 2025. https://doi.org/10.5281/zenodo.17432105`
 
 # License:
 This work is licensed under a [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/).
